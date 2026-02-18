@@ -1,0 +1,12 @@
+button.btn-dark {
+  background-color: #000;
+  border-radius: 6px;
+}
+
+button.btn-light {
+  background-color: #f1f1f1;
+}
+
+a {
+  font-size: 0.9rem;
+}

@@ -1,0 +1,16 @@
+.counter-box {
+  background: white;
+  padding: 20px 20px;
+  border-radius: 8px;
+  
+}
+
+.counter-box h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.row-border{
+  border: 5px solid black;
+  border-radius: 30px;
+}

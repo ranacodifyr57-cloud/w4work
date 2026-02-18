@@ -1,0 +1,49 @@
+.Bottom {
+  position: relative;
+  background-image: url('/bottom.jpg'); /* ensure image is in public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 500px;
+  margin-bottom: -120px; /* overlaps CtaSection */
+  z-index: 2;
+}
+
+/* Overlay for text & button */
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px 50px;
+  box-sizing: border-box;
+}
+
+.cta-content {
+  max-width: 600px;
+  text-align: right;
+  color: white;
+}
+
+.cta-content h1 {
+  font-weight: bold;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.cta-btn {
+  padding: 12px 28px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #2b2a2a;
+}

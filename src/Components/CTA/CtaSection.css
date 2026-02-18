@@ -1,0 +1,66 @@
+.prefooter-wrapper {
+  position: relative;
+  z-index: 5;               /* floats above Bottom and Footer */
+  margin-top: -120px;        /* pulls up over Bottom */
+  margin-bottom: -120px;     /* slightly overlaps Footer */
+}
+
+.prefooter-wrapper .container {
+  max-width: 1300px;
+}
+
+/* Card-like section */
+.prefooter-cta {
+  background: #000;
+  color: #fff;
+  border-radius: 28px;
+  padding: 80px 90px;
+  border: 2px solid #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Text */
+.prefooter-cta h2 {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.prefooter-cta p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #cfcfcf;
+  max-width: 520px;
+}
+
+/* Buttons */
+.cta-btn-light,
+.cta-btn-outline {
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-weight: 600;
+  min-width: 220px;
+}
+
+.cta-btn-light {
+  background: #fff;
+  color: #000;
+  border: none;
+}
+
+.cta-btn-light:hover {
+  background: #eaeaea;
+}
+
+.cta-btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .prefooter-cta {
+    padding: 40px 30px;
+    text-align: center;
+  }
+}
