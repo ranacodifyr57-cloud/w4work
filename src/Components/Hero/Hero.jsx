@@ -6,15 +6,15 @@ import { useNavigate } from 'react-router-dom';
 function Hero() {
 
   const navigate = useNavigate();
-  const goToService =()=>{
+  const goToService = () => {
     navigate("/services")
   }
 
-  const goToApply =()=>{
+  const goToApply = () => {
     navigate("/apply")
   }
   return (
-    <div 
+    <div
       className="hero-section"
       style={{ backgroundImage: `url(${hero})` }}
     >
@@ -22,8 +22,23 @@ function Hero() {
         <p>Work changing lives</p>
         <h1>Champions at WORK</h1>
         <p>We offer result-driven practices that help our clients grow.</p>
-        <Button onClick={goToApply} variant="dark m-2" size="lg">Apply Now</Button>
-        <Button onClick={goToService} variant="secondary m-2" size="lg">Services</Button>
+        <Button
+          onClick={goToApply}
+          variant="dark"
+          size="lg"
+          className="rounded-pill px-5 py-3 m-3"
+        >
+          Apply Now
+        </Button>
+
+        <Button
+          onClick={goToService}
+          variant="outline-light"
+          size="lg"
+          className="rounded-pill px-5 py-3 m-2"
+        >
+          Services
+        </Button>
       </div>
     </div>
   );
